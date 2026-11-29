@@ -8,9 +8,10 @@
 
 ## Technology
 
+- ★ [ 2tb NVME SSD ($350)](https://www.amazon.com/Samsung-Internal-Computing-Workstations-AM/dp/B0DX2DPJZ5)
 - Sound bar or speakers for TV (I imagine Dad knows more about what is good than me)
 - [Apple Watch SE 3 (White) ($220)](https://www.amazon.com/Apple-Smartwatch-Starlight-Aluminum-Always/dp/B0FQFNRH72/)
-- Pay me back for the storage array I panic bought (\$80 * 3 for hard drives and \$200 for enclosure)
+- [4tb Seagate BarraCuda Hard Drive (~$200)](https://www.amazon.com/dp/B07D9C7SQH)
 
 ## Games
 
@@ -30,12 +31,8 @@
 - [Taito-Monogatari Senjougahara Figure ($32)](https://www.amazon.com/Taito-Monogatari-Desktop-Cute-Figure-Senjougahara/dp/B0DZFWZXJX/)
 
 ## Cookware
-Note: Most of this stuff is "the first thing I saw on amazon." If you know a better version, please get that.
-
-- [Zorirushi Rice Cooker ($160) (This brand specifically!)](https://www.amazon.com/Zojirushi-NS-WAC10-WD-5-5-Cup-Uncooked-Cooker/dp/B00ISPBXDM)
-- [Peeler ($12)](https://www.amazon.com/Linden-Sweden-Original-Vegetable-Peeler/dp/B00176JEY4)
-- [Skimmer ($7)](https://www.amazon.com/Hiware-Stainless-Steel-Skimmer-Spoon/dp/B076S9744K)
-- more pots
+- Electric Kettle
+- Compact Toaster
 
 ## Misc
 
